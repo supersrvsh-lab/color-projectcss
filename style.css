@@ -1,0 +1,28 @@
+image{
+    height: 200px;
+    width: 200px;
+}
+
+.font-title{
+    font-weight: normal;
+}
+
+#red{
+    color: red;
+}       
+
+#organge{
+    color: orange;
+}   
+
+#blue{
+    color: blue;
+}   
+
+#green{
+    color: green;
+}   
+
+#yellow{
+    color: yellow;
+}   
